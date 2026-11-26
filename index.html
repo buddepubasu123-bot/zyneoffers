@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#0f0f0f">
+<title>Cheap Deals | Coupons • Gift Cards • OTT @ Lowest Price in India</title>
+<meta name="description" content="Lowest price Netflix, Prime Video, Disney+ Hotstar OTT subscriptions, Swiggy/Zomato food coupons and gift cards in India. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f0f;
+  --card:#161616;
+  --border:#272727;
+  --orange:#ff3d00;
+  --orange-hover:#d93600;
+  --green:#00e676;
+  --text:#ffffff;
+  --muted:#a8a8a8;
+  --maxw:760px;
+}
+*,*:before,*:after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;-webkit-tap-highlight-color:transparent;}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  line-height:1.55;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+img{display:block;max-width:100%;}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 14px;}
+.section{padding:34px 0 10px;}
+.section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px;}
+.section-title h2{font-size:18px;font-weight:800;letter-spacing:0.4px;}
+/* Header */
+header{position:sticky;top:0;z-index:100;background:rgba(15,15,15,0.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+.header-wrap{display:flex;align-items:center;justify-content:space-between;height:54px;padding:0 10px;}
+.logo{display:flex;align-items:center;gap:8px;font-size:18px;font-weight:800;letter-spacing:0.8px;}
+.logo .mark{color:var(--orange);}
+.logo .name{color:var(--text);}
+.search{flex:1;max-width:300px;margin:0 10px;position:relative;height:40px;}
+.search input{width:100%;height:100%;padding:0 14px 0 38px;border-radius:20px;border:1px solid var(--border);background:#111;color:var(--text);font-size:13.5px;font-family:inherit;}
+.search input::placeholder{color:var(--muted);}
+.search input:focus{outline:none;border-color:var(--orange);}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);}
+.wa-btn{display:inline-flex;align-items:center;gap:6px;background:var(--orange);color:#fff;padding:7px 13px;border-radius:28px;font-size:13px;font-weight:800;box-shadow:0 4px 12px rgba(255,61,0,0.4);}
+.wa-btn svg{width:16px;height:16px;color:#fff;}
+/* Hero */
+.hero{padding:26px 14px 22px;border-radius:24px;background:linear-gradient(180deg,#1c1c1c 0%,#0f0f0f 100%);border:1px solid var(--border);margin:8px 0 24px;position:relative;overflow:hidden;}
+.hero .tag{display:inline-block;color:var(--orange);font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px;}
+.hero h1{font-size:27px;font-weight:800;line-height:1.12;margin-bottom:8px;letter-spacing:-0.4px;}
+.hero .price{color:var(--green);font-size:40px;font-weight:800;line-height:1;}
+.hero .mrp{color:var(--muted);font-size:15px;text-decoration:line-through;margin-left:8px;}
+.hero .sub{color:var(--muted);font-size:13px;margin-top:6px;margin-bottom:16px;}
+.countdown{display:flex;gap:8px;margin-bottom:18px;}
+.countdown .box{flex:1;background:#111;border:1px solid var(--border);border-radius:11px;padding:7px 6px;text-align:center;}
+.countdown .box .v{display:block;font-size:19px;font-weight:800;letter-spacing:-0.5px;}
+.countdown .box .l{display:block;font-size:10.5px;color:var(--muted);margin-top:3px;}
+.cta{display:block;width:100%;background:var(--orange);color:#fff;border:none;border-radius:15px;padding:15px;font-size:17px;font-weight:800;text-align:center;cursor:pointer;box-shadow:0 5px 16px rgba(255,61,0,0.45);transition:transform .1s;}
+.cta:active{transform:scale(0.97);}
+/* Cards */
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;}
+.card-img{width:100%;height:120px;background:#111;border-bottom:1px solid var(--border);display:grid;place-items:center;color:var(--muted);font-size:30px;}
+.card-body{padding:12px;display:flex;flex-direction:column;gap:6px;}
+.card-title{font-size:14px;font-weight:700;line-height:1.25;}
+.card-meta{font-size:12px;color:var(--muted);}
+.price-row{display:flex;align-items:flex-end;gap:6px;margin-top:4px;}
+.myprice{color:var(--green);font-weight:800;font-size:16px;}
+.mrp{color:var(--muted);font-size:12.5px;text-decoration:line-through;}
+.disc{font-size:11.5px;font-weight:800;color:var(--orange);background:rgba(255,61,0,0.12);padding:2px 8px;border-radius:10px;display:inline-block;}
+.buy{margin-top:8px;background:var(--orange);color:#fff;border:none;border-radius:11px;padding:9px;font-size:13px;font-weight:800;cursor:pointer;width:100%;box-shadow:0 3px 10px rgba(255,61,0,0.35);}
+.buy:active{transform:scale(0.97);}
+/* Trending horizontal scroll */
+.trend-wrap{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-bottom:-6px;-webkit-overflow-scrolling:touch;}
+.trend-wrap::-webkit-scrollbar{height:6px;}
+.trend-wrap::-webkit-scrollbar-thumb{background:#2a2a2a;border-radius:4px;}
+.trend-card{min-width:155px;flex-shrink:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;}
+.trend-card .card-img{height:105px;}
+/* Grids */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;}
+@media(min-width:620px){.grid-2{grid-template-columns:repeat(4,1fr);}.grid-4{grid-template-columns:repeat(4,1fr);}}
+@media(max-width:480px){.grid-4{grid-template-columns:repeat(2,1fr);}}
+.ott-badge{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-size:21px;font-weight:800;color:#fff;margin:0 auto 10px;box-shadow:0 4px 14px rgba(0,0,0,0.45);}
+.badge-n{background:#e50914;}
+.badge-p{background:#00a8e1;}
+.badge-h{background:#0a2058;}
+.badge-a{background:#ffffff;color:#000000;}
+.badge-s{background:#e60022;}
+.badge-z{background:#d9002f;}
+.badge-y{background:#ff0000;}
+.badge-sp{background:#1ed760;color:#000000;}
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.step{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px 10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px;}
+.step .num{width:40px;height:40px;background:var(--orange);color:#fff;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;}
+.step h4{font-size:15px;font-weight:800;}
+.step p{font-size:12.5px;color:var(--muted);}
+ /* Floating WhatsApp */
+.wa-float{position:fixed;bottom:20px;right:18px;z-index:200;display:inline-flex;align-items:center;gap:8px;background:var(--orange);color:#fff;padding:13px 18px;border-radius:50px;font-size:15px;font-weight:800;box-shadow:0 7px 22px rgba(255,61,0,0.5);cursor:pointer;transition:transform .15s;}
+.wa-float:active{transform:scale(0.94);}
+.wa-float svg{width:20px;height:20px;color:#fff;}
+/* Footer */
+footer{padding:42px 14px 30px;border-top:1px solid var(--border);color:var(--muted);font-size:13px;text-align:center;}
+footer .brand{font-size:17px;font-weight:800;color:var(--orange);margin-bottom:6px;letter-spacing:0.5px;}
+footer p{max-width:420px;margin:0 auto 20px;line-height:1.6;}
+.foot-links{display:flex;justify-content:center;gap:18px;margin-bottom:22px;flex-wrap:wrap;}
+.foot-links a{font-size:13px;font-weight:600;color:var(--text);opacity:.9;}
+.foot-links a:hover{color:var(--orange);}
+.copy{font-size:11.5px;opacity:.7;}
+@media(max-width:480px){.wa-float span{display:none}.wa-float{padding:13px;border-radius:50%;}}
+.view-all{font-size:12.5px;font-weight:700;color:var(--orange);padding:4px 10px;border:1px solid rgba(255,61,0,0.35);border-radius:12px;background:rgba(255,61,0,0.08);}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-wrap">
+    <div class="logo"><div class="mark">▲</div><div class="name">Cheap<span>Deals</span></div></div>
+    <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="m21 21-4.3-4.3" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><input type="text" placeholder="Search coupons, OTT, gift cards..."></div>
+    <a href="https://wa.me/919999999999?text=Hi%20Cheap%20Deals,%20I%20want%20to%20order%20something." class="wa-btn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="#fff"/></svg>WhatsApp</a>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="tag">Today Offer • Limited Stock</div>
+    <h1>Netflix <span class="price">Rs.99/-</span> Only</h1>
+    <div class="sub">Premium 1 Month • Instant Delivery • Pay on UPI</div>
+    <div class="countdown" id="countdown">
+      <div class="box"><span class="v">00</span><span class="l">Days</span></div>
+      <div class="box"><span class="v">00</span><span class="l">Hrs</span></div>
+      <div class="box"><span class="v">00</span><span class="l">Min</span></div>
+      <div class="box"><span class="v">00</span><span class="l">Sec</span></div>
+    </div>
+    <button class="cta" onclick="orderOnWA('Netflix Premium 1 Month - Rs.99/-')">Order on WhatsApp</button>
+  </section>
+<section class="section" id="trending">
+  <div class="section-title"><h2>🔥 Trending Offers</h2><span class="view-all">Scroll →</span></div>
+  <div class="container"><div class="trend-wrap">
+    <article class="trend-card"><div class="card-img">🎬</div><div class="card-body"><div class="card-title">Netflix - Rs.99/- Only</div><div class="price-row"><span class="myprice">Rs.99</span><span class="mrp">Rs.149</span><span class="disc">33% OFF</span></div><button class="buy buy-wa" data-product="Netflix Premium 1 Month - Rs.99/-">Buy on WhatsApp</button></div></article>
+    <article class="trend-card"><div class="card-img">📺</div><div class="card-body"><div class="card-title">Prime Video 1 Year</div><div class="price-row"><span class="myprice">Rs.899</span><span class="mrp">Rs.1,499</span><span class="disc">40% OFF</span></div><button class="buy buy-wa" data-product="Prime Video 1 Year Membership - Rs.899/-">Buy on WhatsApp</button></div></article>
+    <article class="trend-card"><div class="card-img">🔥</div><div class="card-body"><div class="card-title">Disney+ Hotstar 1 Year</div><div class="price-row"><span class="myprice">Rs.749</span><span class="mrp">Rs.1,499</span><span class="disc">50% OFF</span></div><button class="buy buy-wa" data-product="Disney+ Hotstar Premium 1 Year - Rs.749/-">Buy on WhatsApp</button></div></article>
+    <article class="trend-card"><div class="card-img">🍔</div><div class="card-body"><div class="card-title">Swiggy - Flat 25% Off</div><div class="price-row"><span class="myprice">Code CHEAP25</span><span class="disc">FOOD</span></div><button class="buy buy-wa" data-product="Swiggy Coupon - Flat 25% Off (Code: CHEAP25)">Buy on WhatsApp</button></div></article>
+    <article class="trend-card"><div class="card-img">🛒</div><div class="card-body"><div class="card-title">Amazon Pay Gift Card</div><div class="price-row"><span class="myprice">Rs.960</span><span class="mrp">Rs.1,000</span><span class="disc">4% OFF</span></div><button class="buy buy-wa" data-product="Amazon Pay Gift Card Rs.1,000 @ Rs.960">Buy on WhatsApp</button></div></article>
+    <article class="trend-card"><div class="card-img">🎵</div><div class="card-body"><div class="card-title">Spotify Premium 1 Year</div><div class="price-row"><span class="myprice">Rs.599</span><span class="mrp">Rs.1,189</span><span class="disc">50% OFF</span></div><button class="buy buy-wa" data-product="Spotify Premium 1 Year - Rs.599/-">Buy on WhatsApp</button></div></article>
+  </div></div>
+</section>
+<section class="section" id="ott">
+  <div class="section-title"><h2>📺 OTT Subscriptions</h2><span class="view-all">View All</span></div>
+  <div class="container"><div class="grid-4">
+    <article class="card"><div class="ott-badge badge-n">N</div><div class="card-body"><div class="card-title">Netflix</div><div class="card-meta">Standard Mobile • 1 Month</div><div class="price-row"><span class="myprice">Rs.99</span><span class="mrp">Rs.149</span><span class="disc">33% OFF</span></div><button class="buy buy-wa" data-product="Netflix Standard Mobile - 1 Month - Rs.99/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-p">P</div><div class="card-body"><div class="card-title">Prime Video</div><div class="card-meta">Prime Membership • 1 Year</div><div class="price-row"><span class="myprice">Rs.899</span><span class="mrp">Rs.1,499</span><span class="disc">40% OFF</span></div><button class="buy buy-wa" data-product="Amazon Prime Video 1 Year - Rs.899/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-h">H</div><div class="card-body"><div class="card-title">Disney+ Hotstar</div><div class="card-meta">Premium • 1 Year</div><div class="price-row"><span class="myprice">Rs.749</span><span class="mrp">Rs.1,499</span><span class="disc">50% OFF</span></div><button class="buy buy-wa" data-product="Disney+ Hotstar Premium 1 Year - Rs.749/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-a">A</div><div class="card-body"><div class="card-title">Aha</div><div class="card-meta">Premium • 1 Year</div><div class="price-row"><span class="myprice">Rs.299</span><span class="mrp">Rs.548</span><span class="disc">45% OFF</span></div><button class="buy buy-wa" data-product="Aha Premium 1 Year - Rs.299/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-s">S</div><div class="card-body"><div class="card-title">SonyLIV</div><div class="card-meta">Premium • 1 Year</div><div class="price-row"><span class="myprice">Rs.499</span><span class="mrp">Rs.999</span><span class="disc">50% OFF</span></div><button class="buy buy-wa" data-product="SonyLIV Premium 1 Year - Rs.499/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-z">Z</div><div class="card-body"><div class="card-title">Zee5</div><div class="card-meta">Premium • 1 Year</div><div class="price-row"><span class="myprice">Rs.449</span><span class="mrp">Rs.999</span><span class="disc">55% OFF</span></div><button class="buy buy-wa" data-product="Zee5 Premium 1 Year - Rs.449/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-y">Y</div><div class="card-body"><div class="card-title">YouTube Premium</div><div class="card-meta">Individual • 1 Year</div><div class="price-row"><span class="myprice">Rs.699</span><span class="mrp">Rs.1,290</span><span class="disc">46% OFF</span></div><button class="buy buy-wa" data-product="YouTube Premium Individual 1 Year - Rs.699/-">Buy Now</button></div></article>
+    <article class="card"><div class="ott-badge badge-sp">Sp</div><div class="card-body"><div class="card-title">Spotify</div><div class="card-meta">Premium • 1 Year</div><div class="price-row"><span class="myprice">Rs.599</span><span class="mrp">Rs.1,189</span><span class="disc">50% OFF</span></div><button class="buy buy-wa" data-product="Spotify Premium 1 Year - Rs.599/-">Buy Now</button></div></article>
+  </div></div>
+</section>
+<section class="section" id="coupons">
+  <div class="section-title"><h2>🍔 Food &amp; Shopping Coupons</h2><span class="view-all">View All</span></div>
+  <div class="container"><div class="grid-2">
+    <article class="card"><div class="card-img">🍔</div><div class="card-body"><div class="card-title">Swiggy</div><div class="card-meta">Flat 25% Off on Orders Above ₹299</div><div class="price-row"><span class="myprice">Code CHEAP25</span></div><button class="buy buy-wa" data-product="Swiggy Coupon - Flat 25% Off (Code: CHEAP25)">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">🍕</div><div class="card-body"><div class="card-title">Zomato</div><div class="card-meta">₹100 Off on First Order</div><div class="price-row"><span class="myprice">Code ZOM100</span></div><button class="buy buy-wa" data-product="Zomato Coupon - ₹100 Off (Code: ZOM100)">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">🍕</div><div class="card-body"><div class="card-title">Domino's</div><div class="card-meta">Buy 1 Get 1 Free Regular Pizza</div><div class="price-row"><span class="myprice">Code PIZZA21</span></div><button class="buy buy-wa" data-product="Domino's Coupon - Buy 1 Get 1 Free (Code: PIZZA21)">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">👕</div><div class="card-body"><div class="card-title">Myntra</div><div class="card-meta">Extra 20% Off on Fashion</div><div class="price-row"><span class="myprice">Code MYNT20</span></div><button class="buy buy-wa" data-product="Myntra Coupon - Extra 20% Off (Code: MYNT20)">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">🛍️</div><div class="card-body"><div class="card-title">Ajio</div><div class="card-meta">Flat 30% Off on Styles</div><div class="price-row"><span class="myprice">Code AJIO30</span></div><button class="buy buy-wa" data-product="Ajio Coupon - Flat 30% Off (Code: AJIO30)">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">📦</div><div class="card-body"><div class="card-title">Flipkart</div><div class="card-meta">Up to 60% Off Electronics</div><div class="price-row"><span class="myprice">Code FLIP60</span></div><button class="buy buy-wa" data-product="Flipkart Coupon - Up to 60% Off (Code: FLIP60)">Buy on WhatsApp</button></div></article>
+  </div></div>
+</section>
+<section class="section" id="giftcards">
+  <div class="section-title"><h2>🎁 Gift Cards</h2><span class="view-all">View All</span></div>
+  <div class="container"><div class="grid-2">
+    <article class="card"><div class="card-img">🅰️</div><div class="card-body"><div class="card-title">Amazon Pay</div><div class="card-meta">Gift Card • ₹1,000</div><div class="price-row"><span class="myprice">Rs.960</span><span class="mrp">Rs.1,000</span><span class="disc">4% OFF</span></div><button class="buy buy-wa" data-product="Amazon Pay Gift Card Rs.1,000 @ Rs.960">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">▶️</div><div class="card-body"><div class="card-title">Google Play</div><div class="card-meta">Gift Card • ₹1,000</div><div class="price-row"><span class="myprice">Rs.940</span><span class="mrp">Rs.1,000</span><span class="disc">6% OFF</span></div><button class="buy buy-wa" data-product="Google Play Gift Card Rs.1,000 @ Rs.940">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">🎮</div><div class="card-body"><div class="card-title">Steam</div><div class="card-meta">Wallet Code • ₹500</div><div class="price-row"><span class="myprice">Rs.450</span><span class="mrp">Rs.500</span><span class="disc">10% OFF</span></div><button class="buy buy-wa" data-product="Steam Wallet Code Rs.500 @ Rs.450">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">❌</div><div class="card-body"><div class="card-title">Xbox</div><div class="card-meta">Gift Card • ₹500</div><div class="price-row"><span class="myprice">Rs.470</span><span class="mrp">Rs.500</span><span class="disc">6% OFF</span></div><button class="buy buy-wa" data-product="Xbox Gift Card Rs.500 @ Rs.470">Buy on WhatsApp</button></div></article>
+  </div></div>
+</section>
+
+<section class="section" id="combo">
+  <div class="section-title"><h2>🔥 Combo Offers</h2><span class="view-all">View All</span></div>
+  <div class="container"><div class="grid-2">
+    <article class="card"><div class="card-img">🎬📺</div><div class="card-body"><div class="card-title">Netflix + Prime Video</div><div class="card-meta">Combo • 1 Year</div><div class="price-row"><span class="myprice">Rs.1,499</span><span class="mrp">Rs.1,648</span><span class="disc">Save Rs.149</span></div><button class="buy buy-wa" data-product="Netflix + Prime Video Combo 1 Year - Rs.1,499/-">Buy on WhatsApp</button></div></article>
+    <article class="card"><div class="card-img">🔥🅰️</div><div class="card-body"><div class="card-title">Hotstar + Aha</div><div class="card-meta">Combo • 1 Year</div><div class="price-row"><span class="myprice">Rs.999</span><span class="mrp">Rs.2,047</span><span class="disc">Save Rs.1,048</span></div><button class="buy buy-wa" data-product="Disney+ Hotstar + Aha Combo 1 Year - Rs.999/-">Buy on WhatsApp</button></div></article>
+  </div></div>
+</section>
+<section class="section" id="howitworks">
+  <div class="section-title"><h2>⚡ How It Works</h2></div>
+  <div class="container"><div class="steps">
+    <div class="step"><div class="num">1</div><h4>Select Product</h4><p>Choose your OTT plan, coupon or gift card</p></div>
+    <div class="step"><div class="num">2</div><h4>Pay on UPI</h4><p>Pay securely via PhonePe, GPay, Paytm or UPI</p></div>
+    <div class="step"><div class="num">3</div><h4>Get Code</h4><p>Receive your activation code instantly on WhatsApp</p></div>
+  </div></div>
+</section>
+
+</main>
+<footer>
+  <div class="brand">Cheap<span>Deals</span></div>
+  <p>Coupons • Gift Cards • OTT Subscriptions @ Lowest Price in India. Order now on WhatsApp.</p>
+  <div class="foot-links">
+    <a href="#">Trending Offers</a>
+    <a href="#">OTT Subscriptions</a>
+    <a href="#">Coupons</a>
+    <a href="#">Gift Cards</a>
+    <a href="#">How It Works</a>
+  </div>
+  <div class="copy">© 2026 Cheap Deals. All rights reserved.</div>
+</footer>
+<a href="https://wa.me/919999999999?text=Hi%20Cheap%20Deals,%20I%20want%20to%20order%20something." class="wa-float" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="#fff"/></svg><span>WhatsApp</span></a>
+<script>
+const WA_PHONE = '919999999999';
+function waLink(text){return 'https://wa.me/'+WA_PHONE+'?text='+encodeURIComponent(text);}
+function orderOnWA(product){
+  const msg='Hi Cheap Deals! I want to order: *'+product+'*%0aPlease share UPI details and delivery.';
+  location.href=waLink(msg);
+}
+function initCountdown(){
+  const end = new Date().getTime()+24*60*60*1000;
+  const boxes=document.querySelectorAll('#countdown .box .v');
+  function tick(){
+    const d=end-Date.now();
+    if(d<=0){boxes.forEach(b=>{b.textContent='00';});return;}
+    const days=Math.floor(d/86400000);
+    const hrs=Math.floor((d%86400000)/3600000);
+    const mins=Math.floor((d%3600000)/60000);
+    const secs=Math.floor((d%60000)/1000);
+    const vals=[days,hrs,mins,secs];
+    boxes.forEach((b,i)=>{b.textContent=String(vals[i]).padStart(2,'0');});
+  }
+  setInterval(tick,1000);tick();
+}
+document.querySelectorAll('.buy-wa').forEach(function(btn){
+  btn.addEventListener('click',function(){orderOnWA(this.getAttribute('data-product'));});
+});
+initCountdown();
+</script>
+</body>
+</html>
